@@ -24,8 +24,8 @@ const contactInfo = [
   {
     icon: '✉️',
     label: 'Email',
-    value: 'hello@sweethearth.com',
-    href: 'mailto:hello@sweethearth.com',
+    value: 'hello@sweethearth.example',
+    href: 'mailto:hello@sweethearth.example',
     id: 'contact-email-link'
   },
   {
@@ -166,7 +166,7 @@ export default function Contact() {
               <span>💬</span>
               <span>WhatsApp Us</span>
             </a>
-            <a href="mailto:hello@sweethearth.com" className={styles.quickItem} id="quick-email-btn">
+            <a href="mailto:hello@sweethearth.example" className={styles.quickItem} id="quick-email-btn">
               <span>✉️</span>
               <span>Email Us</span>
             </a>

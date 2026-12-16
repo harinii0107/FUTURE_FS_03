@@ -77,7 +77,7 @@ export default function Menu() {
               </p>
             </div>
             <a
-              href="tel:+15551234567"
+              href="tel:+919521453268"
               className="btn btn-primary"
               id="custom-order-call-btn"
             >

@@ -87,7 +87,7 @@ export default function ContactForm() {
 
       {status === 'success' && (
         <div className={styles.successMsg} role="alert">
-          ✅ Thank you! We'll get back to you within 24 hours.
+          ✅ Demo form: nothing was sent. Please call or WhatsApp us to order.
         </div>
       )}
 

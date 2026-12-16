@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { useEffect } from 'react'
 import { featuredProducts, heroBg } from '../../data/products'
 import { testimonials } from '../../data/testimonials'
 import ProductCard from '../../components/ProductCard/ProductCard'
